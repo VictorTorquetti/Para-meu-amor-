@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Para Fernanda ♥</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500&family=Dancing+Script:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="entrada" class="entrada">
+    <div class="entrada-conteudo">
+      <div class="entrada-coracao">♥</div>
+      <p class="entrada-texto">Tem algo esperando por você...</p>
+      <button id="btn-entrar" class="btn-entrar">abrir</button>
+      <p class="entrada-aviso">com som</p>
+    </div>
+  </div>
+
+  <audio id="musica" loop preload="auto">
+    <source src="musica.mp3" type="audio/mpeg" />
+  </audio>
+
+  <button id="toggle-som" class="toggle-som" aria-label="Ligar/desligar som">
+    <svg id="icone-som-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M11 5L6 9H2v6h4l5 4V5z" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M15.5 8.5a5 5 0 010 7M19 5a9 9 0 010 14" stroke-linecap="round"/>
+    </svg>
+    <svg id="icone-som-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="display:none">
+      <path d="M11 5L6 9H2v6h4l5 4V5z" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="22" y1="9" x2="16" y2="15" stroke-linecap="round"/>
+      <line x1="16" y1="9" x2="22" y2="15" stroke-linecap="round"/>
+    </svg>
+  </button>
+
+  <main id="conteudo" class="conteudo">
+
+    <section class="secao secao-abertura">
+      <div class="abertura-conteudo">
+        <p class="sussurro fade-in-delay-1">para</p>
+        <h1 class="nome fade-in-delay-2">Fernanda Santicioli</h1>
+        <div class="linha-decorativa fade-in-delay-3"></div>
+        <p class="frase-abertura fade-in-delay-4">
+          Eu te amo em cada detalhe.<br/>
+          Eu te amo em todos os aspectos.<br/>
+          Eu te amo de todas as formas.<br/>
+          Eu te amo a cada segundo.<br/>
+          Eu te amo pro resto da minha vida.<br/>
+          <span class="frase-destaque">Eu te amo demais, Fernanda.</span>
+        </p>
+        <div class="scroll-indicator fade-in-delay-5">
+          <span>role para baixo</span>
+          <div class="seta-baixo"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-foto reveal">
+      <div class="foto-wrapper">
+        <div class="moldura">
+          <img src="foto1.jpg" alt="" class="foto" />
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-citacao reveal">
+      <div class="citacao-wrapper">
+        <div class="aspas">"</div>
+        <p class="citacao">Eu não sabia o que era<br/>estar inteiro<br/>até te encontrar.</p>
+        <div class="aspas aspas-fim">"</div>
+      </div>
+    </section>
+
+    <section class="secao secao-foto reveal">
+      <div class="foto-wrapper">
+        <div class="moldura">
+          <img src="foto2.jpg" alt="" class="foto" />
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-foto reveal">
+      <div class="foto-wrapper">
+        <div class="moldura moldura-destaque">
+          <img src="foto3.jpg" alt="" class="foto" />
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-video reveal">
+      <div class="video-wrapper">
+        <video class="video-player" controls playsinline preload="metadata" muted>
+          <source src="video.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </section>
+
+    <section class="secao secao-final reveal">
+      <p class="final-data">12 de junho de 2026</p>
+      <div class="linha-decorativa"></div>
+      <p class="final-texto">feliz dia dos namorados</p>
+      <p class="final-coracao">♥</p>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
